@@ -1,0 +1,36 @@
+# Unreal Engine 5 generated directories
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/Receipts/
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Compiled / packaged artifacts
+Builds/
+Packaged/
+*.pak
+*.umap.autosave
+
+# Model weights (do NOT commit large GGUF/GGML files; use releases or LFS)
+models/
+*.gguf
+*.ggml
+*.bin
+
+# Local tooling / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local runtime artifacts
+logs/
+*.log
